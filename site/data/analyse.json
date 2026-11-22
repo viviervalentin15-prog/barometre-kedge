@@ -6,52 +6,52 @@
    "2025-11-21"
   ],
   "dynamique": {
-   "correlation_moyenne": 0.086,
+   "correlation_moyenne": 0.085,
    "pct_dates_correlation_positive": 87.0,
    "ecart_quintiles_perf12m": 9.2,
    "ecart_quintiles_relatif_secteur": 9.5,
    "dispersion_top": 61.9,
-   "dispersion_bas": 63.1
+   "dispersion_bas": 63.0
   },
   "risque": {
    "correlation_moyenne": -0.066,
    "pct_dates_correlation_positive": 29.0,
-   "ecart_quintiles_perf12m": -25.7,
-   "ecart_quintiles_relatif_secteur": -25.8,
+   "ecart_quintiles_perf12m": -25.6,
+   "ecart_quintiles_relatif_secteur": -25.7,
    "dispersion_top": 25.3,
-   "dispersion_bas": 100.2
+   "dispersion_bas": 100.1
   },
   "combine": {
    "correlation_moyenne": 0.014,
    "pct_dates_correlation_positive": 55.0,
    "ecart_quintiles_perf12m": -9.6,
-   "ecart_quintiles_relatif_secteur": -9.4,
+   "ecart_quintiles_relatif_secteur": -9.3,
    "dispersion_top": 30.8,
    "dispersion_bas": 80.7
   }
  },
  "controles": {
-  "correlation_score_potentiel_analystes": -0.54,
-  "correlation_score_perf_passee_1an": 0.47,
+  "correlation_score_potentiel_analystes": -0.56,
+  "correlation_score_perf_passee_1an": 0.49,
   "score_moyen_par_recommandation": {
    "buy": 51.0,
-   "hold": 52.0,
-   "none": 49.1,
-   "strong_buy": 47.5,
-   "underperform": 54.1
+   "hold": 52.1,
+   "none": 49.4,
+   "strong_buy": 47.2,
+   "underperform": 54.5
   },
   "correlations_entre_familles": {
-   "f_valorisation/f_dynamique": -0.11,
+   "f_valorisation/f_dynamique": -0.07,
    "f_valorisation/f_risque": 0.24,
    "f_valorisation/f_qualite": -0.23,
-   "f_dynamique/f_risque": 0.42,
-   "f_dynamique/f_qualite": 0.06,
+   "f_dynamique/f_risque": 0.46,
+   "f_dynamique/f_qualite": 0.04,
    "f_risque/f_qualite": -0.07
   },
   "secteurs_poids_tendance": 0.4,
   "secteurs_correlation_classement_avec_vs_sans_tendance": 0.95,
-  "secteurs_ecart_type_part_entreprises": 5.8,
-  "secteurs_ecart_type_part_tendance": 27.5
+  "secteurs_ecart_type_part_entreprises": 6.1,
+  "secteurs_ecart_type_part_tendance": 28.6
  },
  "macro": {
   "commun": {
@@ -90,31 +90,31 @@
     ],
     "strategies": {
      "achat_conservation": {
-      "rendement_annuel": 5.7,
-      "volatilite": 14.9,
+      "rendement_annuel": 5.5,
+      "volatilite": 15.0,
       "pire_baisse": -54.2,
-      "ratio_rendement_risque": 0.38,
+      "ratio_rendement_risque": 0.37,
       "mois_investis_pct": null
      },
      "investi_si_score_45": {
-      "rendement_annuel": 6.4,
-      "volatilite": 12.8,
+      "rendement_annuel": 6.3,
+      "volatilite": 12.9,
       "pire_baisse": -29.5,
-      "ratio_rendement_risque": 0.5,
+      "ratio_rendement_risque": 0.49,
       "mois_investis_pct": 89.0
      },
      "investi_si_score_50": {
-      "rendement_annuel": 5.8,
+      "rendement_annuel": 5.7,
       "volatilite": 11.7,
       "pire_baisse": -22.8,
-      "ratio_rendement_risque": 0.5,
+      "ratio_rendement_risque": 0.48,
       "mois_investis_pct": 84.0
      },
      "investi_si_score_55": {
-      "rendement_annuel": 5.1,
+      "rendement_annuel": 5.0,
       "volatilite": 11.0,
       "pire_baisse": -22.8,
-      "ratio_rendement_risque": 0.47,
+      "ratio_rendement_risque": 0.45,
       "mois_investis_pct": 75.0
      }
     }
@@ -147,38 +147,38 @@
      {
       "tranche": "> 65",
       "mois": 136,
-      "perf_12m": 7.3,
+      "perf_12m": 7.2,
       "pct_positif": 76.0,
       "pire_baisse_12m": -6.1
      }
     ],
     "strategies": {
      "achat_conservation": {
-      "rendement_annuel": 5.3,
+      "rendement_annuel": 5.2,
       "volatilite": 15.8,
       "pire_baisse": -47.6,
       "ratio_rendement_risque": 0.33,
       "mois_investis_pct": null
      },
      "investi_si_score_45": {
-      "rendement_annuel": 8.0,
-      "volatilite": 13.8,
+      "rendement_annuel": 7.9,
+      "volatilite": 13.9,
       "pire_baisse": -23.7,
-      "ratio_rendement_risque": 0.58,
+      "ratio_rendement_risque": 0.57,
       "mois_investis_pct": 92.0
      },
      "investi_si_score_50": {
-      "rendement_annuel": 6.1,
+      "rendement_annuel": 6.0,
       "volatilite": 13.4,
       "pire_baisse": -29.5,
-      "ratio_rendement_risque": 0.45,
+      "ratio_rendement_risque": 0.44,
       "mois_investis_pct": 89.0
      },
      "investi_si_score_55": {
-      "rendement_annuel": 5.6,
-      "volatilite": 12.3,
+      "rendement_annuel": 5.5,
+      "volatilite": 12.4,
       "pire_baisse": -25.3,
-      "ratio_rendement_risque": 0.46,
+      "ratio_rendement_risque": 0.45,
       "mois_investis_pct": 84.0
      }
     }
@@ -213,38 +213,38 @@
      {
       "tranche": "> 65",
       "mois": 148,
-      "perf_12m": 10.8,
+      "perf_12m": 10.7,
       "pct_positif": 84.0,
       "pire_baisse_12m": -4.9
      }
     ],
     "strategies": {
      "achat_conservation": {
-      "rendement_annuel": 8.6,
-      "volatilite": 14.8,
+      "rendement_annuel": 8.4,
+      "volatilite": 14.9,
       "pire_baisse": -52.6,
-      "ratio_rendement_risque": 0.58,
+      "ratio_rendement_risque": 0.56,
       "mois_investis_pct": null
      },
      "investi_si_score_45": {
-      "rendement_annuel": 9.4,
-      "volatilite": 12.8,
+      "rendement_annuel": 9.2,
+      "volatilite": 12.9,
       "pire_baisse": -31.6,
-      "ratio_rendement_risque": 0.74,
+      "ratio_rendement_risque": 0.72,
       "mois_investis_pct": 90.0
      },
      "investi_si_score_50": {
-      "rendement_annuel": 8.8,
-      "volatilite": 12.0,
+      "rendement_annuel": 8.6,
+      "volatilite": 12.1,
       "pire_baisse": -25.3,
-      "ratio_rendement_risque": 0.73,
+      "ratio_rendement_risque": 0.71,
       "mois_investis_pct": 85.0
      },
      "investi_si_score_55": {
-      "rendement_annuel": 8.3,
-      "volatilite": 11.3,
+      "rendement_annuel": 8.1,
+      "volatilite": 11.4,
       "pire_baisse": -20.0,
-      "ratio_rendement_risque": 0.73,
+      "ratio_rendement_risque": 0.71,
       "mois_investis_pct": 79.0
      }
     }
@@ -284,31 +284,31 @@
     ],
     "strategies": {
      "achat_conservation": {
-      "rendement_annuel": 8.7,
-      "volatilite": 15.7,
+      "rendement_annuel": 8.5,
+      "volatilite": 15.8,
       "pire_baisse": -47.5,
-      "ratio_rendement_risque": 0.56,
+      "ratio_rendement_risque": 0.54,
       "mois_investis_pct": null
      },
      "investi_si_score_45": {
-      "rendement_annuel": 11.4,
-      "volatilite": 13.8,
+      "rendement_annuel": 11.1,
+      "volatilite": 13.9,
       "pire_baisse": -24.8,
-      "ratio_rendement_risque": 0.82,
+      "ratio_rendement_risque": 0.8,
       "mois_investis_pct": 92.0
      },
      "investi_si_score_50": {
-      "rendement_annuel": 10.1,
-      "volatilite": 13.5,
+      "rendement_annuel": 9.9,
+      "volatilite": 13.6,
       "pire_baisse": -31.6,
-      "ratio_rendement_risque": 0.75,
+      "ratio_rendement_risque": 0.72,
       "mois_investis_pct": 90.0
      },
      "investi_si_score_55": {
-      "rendement_annuel": 9.5,
-      "volatilite": 12.7,
+      "rendement_annuel": 9.3,
+      "volatilite": 12.8,
       "pire_baisse": -20.0,
-      "ratio_rendement_risque": 0.75,
+      "ratio_rendement_risque": 0.73,
       "mois_investis_pct": 86.0
      }
     }
@@ -343,7 +343,7 @@
      {
       "tranche": "> 65",
       "mois": 75,
-      "perf_12m": 0.0,
+      "perf_12m": -0.0,
       "pct_positif": 49.0,
       "pire_baisse_12m": -9.4
      }
@@ -353,25 +353,25 @@
       "rendement_annuel": 1.8,
       "volatilite": 17.3,
       "pire_baisse": -56.2,
-      "ratio_rendement_risque": 0.11,
+      "ratio_rendement_risque": 0.1,
       "mois_investis_pct": null
      },
      "investi_si_score_45": {
-      "rendement_annuel": 2.2,
+      "rendement_annuel": 2.1,
       "volatilite": 14.9,
       "pire_baisse": -29.8,
-      "ratio_rendement_risque": 0.15,
+      "ratio_rendement_risque": 0.14,
       "mois_investis_pct": 90.0
      },
      "investi_si_score_50": {
-      "rendement_annuel": -0.2,
+      "rendement_annuel": -0.3,
       "volatilite": 13.2,
       "pire_baisse": -47.5,
       "ratio_rendement_risque": -0.02,
       "mois_investis_pct": 79.0
      },
      "investi_si_score_55": {
-      "rendement_annuel": -0.1,
+      "rendement_annuel": -0.2,
       "volatilite": 12.4,
       "pire_baisse": -42.2,
       "ratio_rendement_risque": -0.01,
@@ -428,7 +428,7 @@
       "mois_investis_pct": 91.0
      },
      "investi_si_score_50": {
-      "rendement_annuel": 2.6,
+      "rendement_annuel": 2.5,
       "volatilite": 14.8,
       "pire_baisse": -29.7,
       "ratio_rendement_risque": 0.17,
@@ -436,9 +436,9 @@
      },
      "investi_si_score_55": {
       "rendement_annuel": -0.3,
-      "volatilite": 13.0,
+      "volatilite": 13.1,
       "pire_baisse": -45.8,
-      "ratio_rendement_risque": -0.02,
+      "ratio_rendement_risque": -0.03,
       "mois_investis_pct": 73.0
      }
     }
