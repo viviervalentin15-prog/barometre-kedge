@@ -182,7 +182,7 @@ date,value,source
 2018-01-01,8.7,BCE chômage zone euro
 2018-02-01,8.6,BCE chômage zone euro
 2018-03-01,8.5,BCE chômage zone euro
-2018-04-01,8.4,BCE chômage zone euro
+2018-04-01,8.5,BCE chômage zone euro
 2018-05-01,8.3,BCE chômage zone euro
 2018-06-01,8.3,BCE chômage zone euro
 2018-07-01,8.1,BCE chômage zone euro
@@ -258,9 +258,9 @@ date,value,source
 2024-05-01,6.4,BCE chômage zone euro
 2024-06-01,6.4,BCE chômage zone euro
 2024-07-01,6.4,BCE chômage zone euro
-2024-08-01,6.4,BCE chômage zone euro
+2024-08-01,6.3,BCE chômage zone euro
 2024-09-01,6.3,BCE chômage zone euro
-2024-10-01,6.2,BCE chômage zone euro
+2024-10-01,6.3,BCE chômage zone euro
 2024-11-01,6.2,BCE chômage zone euro
 2024-12-01,6.3,BCE chômage zone euro
 2025-01-01,6.3,BCE chômage zone euro
@@ -284,3 +284,4 @@ date,value,source
 2026-07-01,6.5,BCE chômage zone euro
 2026-08-01,6.5,BCE chômage zone euro
 2026-09-01,6.6,BCE chômage zone euro
+2026-10-01,6.6,BCE chômage zone euro
